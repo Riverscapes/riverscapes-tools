@@ -8,7 +8,7 @@ sidebar_position: 6
 
 <img src="/img/hydro/q2_vign.png" alt="Hydrologic Context Q2" style={{ width: "50%", height: "auto", marginBottom: "1rem" }} />
 
-The Hydrologic Context Tool is a Python 3 package to generate a Hydrologic Context project. 
+The Hydrologic Context Tool provides estimates for low flow (baseflow) and typical flood flow (e.g., two year recurrence-interval) magnitudes for each reach of an input drainage network. **Measurements** of discharge occur at discrete streamgage locations, but in the context of restoration/conservation planning and flood risk assessment, estimates for flow are useful throughout the drainage network, not just at that one location. Discharge scales with contributing upstream drainagea area (i.e., bigger areas produce more stream flow), and is a function of the climate and geology within that contributing area. This tool uses either regional regressions developed by USGS (and the basin characteristics that the equations use) or simple data-driven drainage area regressions based on nearby streamgage data to estimate flow values, and attribute them to each reach of the draingage network based on it's upstream drainage area. Additionally, the tool quantifies the stream power, or the amount of energy the stream is expending against the bed and banks, associated with those flows.
 
 The source code is available on [GitHub](https://github.com/Riverscapes/riverscapes-tools/tree/HEAD/packages/hydro). 
 
